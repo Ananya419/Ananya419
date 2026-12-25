@@ -18,8 +18,8 @@
 
 I'm a final-year Computer Science (AI & ML) student working toward AI/ML engineering. My work covers the whole path from data to a usable model: collecting and cleaning data, training and evaluating models, and serving them through APIs and simple interfaces. Most of it is in medical imaging, computer vision and LLM-powered applications, usually built in small teams.
 
-- **Now** — Google Gemini Student Ambassador at Kalinga University, running AI-literacy sessions for students
 - **Recently** — Data Analyst Intern at Bluestock Fintech (May–Jul 2026): financial-ratio engine, stock screener and peer comparison
+- **Community** — Google Gemini Student Ambassador at Kalinga University (2026, completed Nov 2026): ran AI-literacy sessions for students
 - **Studying** — B.Tech CSE (AI & ML), Kalinga University, 2023–2027 · CGPA 9.01/10
 - **Exploring** — LLM agents: tool use, MCP servers and human-in-the-loop safeguards
 

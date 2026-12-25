@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://ananya419.github.io/my_portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1f3a5c?style=flat-square"></a>
-  <a href="https://ananya419.github.io/my_portfolio/resume.html"><img alt="Resume" src="https://img.shields.io/badge/Resume-1f3a5c?style=flat-square"></a>
+  <a href="https://ananya419.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1f3a5c?style=flat-square"></a>
+  <a href="https://ananya419.github.io/assets/Ananya_Shahi_Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-1f3a5c?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/ananya-shahi-1a1390305/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1f3a5c?style=flat-square"></a>
   <a href="mailto:shahiananya381@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1f3a5c?style=flat-square"></a>
 </p>
